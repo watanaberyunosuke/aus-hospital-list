@@ -24,7 +24,7 @@ platformdirs==4.16.0
 psycopg2-binary==2.9.13
 pydantic
 pydantic_core
-Pygments==2.21.0
+Pygments==2.21.1
 python-dotenv==1.2.4
 python-multipart==0.0.37
 PyYAML==6.0.5
